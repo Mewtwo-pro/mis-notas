@@ -14,7 +14,6 @@ flatpak override --user --unset-env=LIBGL_ALWAYS_SOFTWARE com.dec05eba.gpu_scree
 
 *Verificación:* Ejecuta `flatpak override --user --show com.dec05eba.gpu_screen_recorder` y confirma que `LIBGL_ALWAYS_SOFTWARE` no siga forzada a `1`.
 
-
 3. **Probar una grabación limpia sin variables extra:** 1 min.
 Lanza una prueba corta con el comando simple y ciérrala con `Ctrl + C` tras unos segundos:
 
